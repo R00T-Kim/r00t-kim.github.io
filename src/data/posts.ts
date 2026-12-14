@@ -38,6 +38,24 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    id: 202,
+    slug: "aaos-02-what-aaos-adds",
+    title: "AAOS Teardown #2 AAOS가 Android에 더한 것",
+    titleEn: "AAOS Teardown #2 What AAOS Adds to Android",
+    summary:
+      "Android 부팅이 끝났는데 왜 Binder 서비스 목록에 CarService가 없었을까요? Android 15 차량 에뮬레이터와 AOSP 소스를 비교해 CarService의 시작 과정과 VHAL까지 이어지는 Binder 호출을 따라갑니다.",
+    summaryEn:
+      "Why was CarService missing after Android finished booting? I compared an Android 15 vehicle emulator with AOSP to trace CarService startup, Binder calls, and the Vehicle HAL.",
+    date: "2026-12-15",
+    url: "https://oobs.io/posts/aaos-teardown-02-what-aaos-adds/",
+    canonical: { en: "https://oobs.io/posts/aaos-teardown-02-what-aaos-adds/" },
+    type: "analysis",
+    tags: ["Automotive", "Android", "AAOS", "CarService", "VHAL"],
+    series: "AAOS Teardown",
+    lang: "ko",
+    contentTranslations: { en: "aaos-02-what-aaos-adds.en" },
+  },
+  {
     id: 201,
     slug: "aaos-01-android-basics",
     title: "AAOS Teardown #1 Android 보안 기본기",

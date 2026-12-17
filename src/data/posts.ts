@@ -43,9 +43,9 @@ export const posts: Post[] = [
     title: "AAOS Teardown #2 AAOS가 Android에 더한 것",
     titleEn: "AAOS Teardown #2 What AAOS Adds to Android",
     summary:
-      "Android 부팅이 끝났는데 왜 Binder 서비스 목록에 CarService가 없었을까요? Android 15 차량 에뮬레이터와 AOSP 소스를 비교해 CarService의 시작 과정과 VHAL까지 이어지는 Binder 호출을 따라갑니다.",
+      "Android 부팅이 끝났는데 왜 Binder 서비스 목록에 car_service가 없었을까요? CarService가 시작되는 과정을 따라가고, 앱에서 바꾼 설정 온도가 VHAL까지 가는 길을 추적합니다.",
     summaryEn:
-      "Why was CarService missing after Android finished booting? I compared an Android 15 vehicle emulator with AOSP to trace CarService startup, Binder calls, and the Vehicle HAL.",
+      "Why was car_service missing from the Binder service list after Android finished booting? I traced CarService startup and followed a temperature setting from an app to the VHAL.",
     date: "2026-12-15",
     url: "https://oobs.io/posts/aaos-teardown-02-what-aaos-adds/",
     canonical: { en: "https://oobs.io/posts/aaos-teardown-02-what-aaos-adds/" },
